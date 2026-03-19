@@ -1,3 +1,9 @@
+package gestor;
+
+import figuras.Circulo;
+import figuras.Rectangulo;
+import figuras.Triangulo;
+
 import java.util.ArrayList;
 
 public class GestorFiguras {

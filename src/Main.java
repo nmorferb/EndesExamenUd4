@@ -1,3 +1,8 @@
+import figuras.Circulo;
+import figuras.Rectangulo;
+import figuras.Triangulo;
+import gestor.GestorFiguras;
+
 public class Main {
     public static void main(String[] args) {
 

@@ -1,3 +1,5 @@
+package figuras;
+
 public class Circulo {
     private double radio;
 
