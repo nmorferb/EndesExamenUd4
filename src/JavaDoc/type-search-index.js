@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"figuras","l":"Circulo"},{"p":"gestor","l":"GestorFiguras"},{"p":"<Unnamed>","l":"Main"},{"p":"figuras","l":"Rectangulo"},{"p":"figuras","l":"Triangulo"}];updateSearchResults();
