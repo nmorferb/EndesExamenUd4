@@ -24,38 +24,50 @@ public class GestorFiguras {
         for (Object f : figuras) {
 
             // horrible uso de instanceof
-            if (f instanceof Circulo) {
+            if (circulo(f)) {
                 Circulo circulo = (Circulo) f;
                 System.out.println("Area circulo: " + circulo.calcularArea());
             }
 
-            if (f instanceof Rectangulo) {
+            if (rectangulo(f)) {
                 Rectangulo rectangulo = (Rectangulo) f;
                 System.out.println("Area rectangulo: " + rectangulo.calcularArea());
             }
 
-            if (f instanceof Triangulo) {
+            if (triangulo(f)) {
                 Triangulo triangulo = (Triangulo) f;
                 System.out.println("Area triangulo: " + triangulo.calcularArea());
             }
         }
     }
 
+    private static boolean triangulo(Object f) {
+        return f instanceof Triangulo;
+    }
+
+    private static boolean rectangulo(Object f) {
+        return f instanceof Rectangulo;
+    }
+
+    private static boolean circulo(Object f) {
+        return f instanceof Circulo;
+    }
+
     public void mostrarPerimetros() {
 
         for (Object f : figuras) {
 
-            if (f instanceof Circulo) {
+            if (circulo(f)) {
                 Circulo circulo = (Circulo) f;
                 System.out.println("Perimetro circulo: " + circulo.calcularPerimetro());
             }
 
-            if (f instanceof Rectangulo) {
+            if (rectangulo(f)) {
                 Rectangulo rectangulo = (Rectangulo) f;
                 System.out.println("Perimetro rectangulo: " + rectangulo.calcularPerimetro());
             }
 
-            if (f instanceof Triangulo) {
+            if (triangulo(f)) {
                 Triangulo triangulo = (Triangulo) f;
                 System.out.println("Perimetro triangulo: " + triangulo.calcularPerimetro());
             }
@@ -66,15 +78,15 @@ public class GestorFiguras {
 
         for (Object figura : figuras) {
 
-            if (figura instanceof Circulo) {
+            if (circulo(figura)) {
                 ((Circulo) figura).dibujar();
             }
 
-            if (figura instanceof Rectangulo) {
+            if (rectangulo(figura)) {
                 ((Rectangulo) figura).dibujar();
             }
 
-            if (figura instanceof Triangulo) {
+            if (triangulo(figura)) {
                 ((Triangulo) figura).dibujar();
             }
         }
