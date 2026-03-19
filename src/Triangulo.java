@@ -1,16 +1,16 @@
 public class Triangulo {
-    public double base;
-    public double altura;
-    public double lado1;
-    public double lado2;
-    public double lado3;
+    private double base;
+    private double altura;
+    private double lado1;
+    private double lado2;
+    private double lado3;
 
-    public Triangulo(double base, double altura, double l1, double l2, double l3) {
+    public Triangulo(double base, double altura, double lado1, double lado2, double lado3) {
         this.base = base;
         this.altura = altura;
-        this.lado1 = l1;
-        this.lado2 = l2;
-        this.lado3 = l3;
+        this.lado1 = lado1;
+        this.lado2 = lado2;
+        this.lado3 = lado3;
     }
 
     public double calcularArea() {
