@@ -6,6 +6,11 @@ import figuras.Triangulo;
 
 import java.util.ArrayList;
 
+//Clase GestorFiguras
+//Con un ArrayList donde guarda las figuras
+//
+
+
 public class GestorFiguras {
     private ArrayList<Object> figuras;
 
@@ -13,18 +18,22 @@ public class GestorFiguras {
         figuras = new ArrayList<>();
     }
 
+    //Metodo agregarFigura, agrega figuras a un ArrayList
     public void agregarFigura(Object figura) {
         figuras.add(figura);
     }
 
+    //Metodo getFiguras, devuelve las figuras
     public ArrayList<Object> getFiguras() {
         return figuras;
     }
 
+    //Metodo setFiguras modifica las figuras
     private void setFiguras(ArrayList<Object> figuras) {
         this.figuras = figuras;
     }
 
+    //Metodo mostrarAreas, nos muestra las areas de las distintas figuras
     public void mostrarAreas() {
 
         for (Object f : figuras) {
@@ -59,6 +68,7 @@ public class GestorFiguras {
         return f instanceof Circulo;
     }
 
+    //Metodo mostrarPerimetros, nos muestra el perimetro de las figuras
     public void mostrarPerimetros() {
 
         for (Object f : figuras) {
@@ -80,6 +90,7 @@ public class GestorFiguras {
         }
     }
 
+    //Metodo dibujarTodo, nos dibuja las figuras
     public void dibujarTodo() {
 
         for (Object figura : figuras) {
