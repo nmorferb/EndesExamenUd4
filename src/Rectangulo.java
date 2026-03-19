@@ -8,6 +8,22 @@ public class Rectangulo {
         this.alto = alto;
     }
 
+    public double getAncho() {
+        return ancho;
+    }
+
+    private void setAncho(double ancho) {
+        this.ancho = ancho;
+    }
+
+    public double getAlto() {
+        return alto;
+    }
+
+    private void setAlto(double alto) {
+        this.alto = alto;
+    }
+
     public double calcularArea() {
         return ancho * alto;
     }

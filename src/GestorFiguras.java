@@ -11,6 +11,14 @@ public class GestorFiguras {
         figuras.add(figura);
     }
 
+    public ArrayList<Object> getFiguras() {
+        return figuras;
+    }
+
+    private void setFiguras(ArrayList<Object> figuras) {
+        this.figuras = figuras;
+    }
+
     public void mostrarAreas() {
 
         for (Object f : figuras) {
